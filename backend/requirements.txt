@@ -1,0 +1,9 @@
+fastapi==0.116.1
+httpx==0.28.1
+phonenumbers==8.13.55
+python-dotenv==1.1.1
+python-multipart==0.0.20
+ruff==0.12.10
+supabase==2.18.1
+twilio==9.8.0
+uvicorn[standard]==0.35.0
